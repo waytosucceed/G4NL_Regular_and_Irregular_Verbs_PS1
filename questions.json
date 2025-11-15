@@ -1,0 +1,156 @@
+{
+  "heading": "Regular and Irregular Verbs",
+  "topics": [
+    {
+      "heading": "Regular and Irregular Verbs",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": " \"Said\" is the past tense of \"say.\"",
+    "options": [{ "text": "True" }, { "text": "False" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": " \"Threw\" is the past tense of \"throw.\"",
+    "options": [{ "text": "True" }, { "text": "False" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": " \"Fixed\" is an irregular verb.",
+    "options": [{ "text": "True" }, { "text": "False" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": " \"Rode\" is the past tense of \"ride.\"",
+    "options": [{ "text": "True" }, { "text": "False" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": " \"Washed\" is a regular verb.",
+    "options": [{ "text": "True" }, { "text": "False" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": " Choose the correct verb:<br> He ______ his toy under the bed yesterday.",
+    "options": [{ "text": "hide" }, { "text": "hid" }, { "text": "hiding" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": " Which is the past tense of \"say\"?",
+    "options": [{ "text": "sayed" }, { "text": "saying" }, { "text": "said" }],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": " Choose the correct verb:<br> The children ______ loudly in the playground.",
+    "options": [{ "text": "laughed" }, { "text": "laughter" }, { "text": "laughing" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": " Which verb is irregular?",
+    "options": [{ "text": "laughed" }, { "text": "kept" }, { "text": "yelled" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": " Choose the correct sentence.",
+    "options": [
+      { "text": "She washed her clothes last night." },
+      { "text": "She wash her clothes last night." },
+      { "text": "She washing her clothes last night." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": " Which is a regular verb in the past tense?",
+    "options": [{ "text": "fixed" }, { "text": "rode" }, { "text": "threw" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": " Choose the correct verb:<br> He ______ a big sandwich for lunch yesterday.",
+    "options": [{ "text": "eat" }, { "text": "ate" }, { "text": "eats" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": " Which verb is irregular in the past tense?",
+    "options": [{ "text": "played" }, { "text": "washed" }, { "text": "took" }],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": " Choose the regular past tense verb:<br> We ______ the classroom after school.",
+    "options": [{ "text": "clean" }, { "text": "cleaned" }, { "text": "cleaning" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": " Choose the correct past tense verb:<br> Yesterday, I ______ my bike to the park.",
+    "options": [{ "text": "ride" }, { "text": "rode" }, { "text": "riding" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": " Fill in the blank:<br> She ______ her bag on the chair yesterday.",
+    "options": [{ "text": "laid" }, { "text": "lay" }, { "text": "lays" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 17,
+    "question": " Fill in the blank:<br> The boy ______ happily when he heard the joke.",
+    "options": [{ "text": "laugh" }, { "text": "laughed" }, { "text": "laughing" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 18,
+    "question": " Fill in the blank:<br> The sun ______ in the east this morning.",
+    "options": [{ "text": "rises" }, { "text": "rose" }, { "text": "rise" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": " Fill in the blank:<br> They ______ the chairs before the guests arrived.",
+    "options": [{ "text": "fixed" }, { "text": "fix" }, { "text": "fixing" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 20,
+    "question": " Fill in the blank:<br> She ______ a letter to her friend yesterday.",
+    "options": [{ "text": "write" }, { "text": "writes" }, { "text": "wrote" }],
+    "answer": 2
+  },
+  {
+    "questionNo": 21,
+    "question": " What does the word fence mean?",
+    "options": [
+      { "text": "A type of plant" },
+      { "text": "A structure that encloses or separates an area" },
+      { "text": "A place to play football" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": " Which sentence uses advise correctly?",
+    "options": [
+      { "text": "I advise you to eat more vegetables." },
+      { "text": "I advise the book on the table." },
+      { "text": "I advise the dog to bark loudly." }
+    ],
+    "answer": 0
+  }
+]
+
+
+    }
+  ]
+}
